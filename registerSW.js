@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Latido-preview/sw.js', { scope: '/Latido-preview/' })})}
